@@ -1,0 +1,5 @@
+# Python 3.12+ dependencies (verified on Python 3.13.5)
+numpy>=2.0.0
+scipy>=1.14.0
+pandas>=2.2.0
+statsmodels>=0.14.0

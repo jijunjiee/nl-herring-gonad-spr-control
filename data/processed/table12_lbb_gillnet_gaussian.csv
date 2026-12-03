@@ -1,0 +1,2 @@
+"scenario","stratum","GLmean_med","GLmean_lo","GLmean_hi","SD_med","SD_lo","SD_hi","Linf_med","MK_med","FK_med","FM_med","FM_lo","FM_hi","ZK_med"
+"LBB8_Gillnet_Gaussian_GausSelTrue","S2_Gillnet_Random",34.44,33.01,36.521,3.639,3.175,4.267,38.949,1.473,0.44,0.302,0.115,0.718,1.928

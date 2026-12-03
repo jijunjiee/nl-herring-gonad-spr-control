@@ -1,0 +1,128 @@
+﻿Variable,Description,code/value
+SampleId,Unique identifier for each sample (contains multiple specimens), -
+CatchDate,The date the specimen was caught, -
+VesselCode,Unique identifier for vessel that caught the specimen,0-Unkown vessel
+Area,Area where the specimen was collected,"A01-Pistolet Bay Area (Cape Norman to Cape Bauld)
+A02-St. Anthony Area (Cape Bauld to Goose Cape)
+A03-Hare Bay Region (Goose Cape to Cape Fox)
+A04-White Bay Region (Cape Fox to Partridge Point)
+A05-Baie Verte Region (Partridge Point to Cape St. John)
+B06-Cape St. John to New Bay Head
+B07-Twillingate Area (New Bay Head to Farewell Head)
+B08-Fogo (around Fogo)
+B09-Hamilton Sound (Farewell Head to Cape Freels)
+C10-Northern Outer Bay (Cape Freels to Newport)
+C11-Northern Inner Bay (Newport to Salvage)
+C12-Southern Inner Bay (Salvage to Western Head)
+C13-Southern Oter Bay (Western Head to Cape Bonavista)
+D14-Catalina Area (Cape Bonavista to South Head)
+D15-Northern Outer Bay (South Head to Bonavisture Head)
+D16-Eastern Inner Bay (Bonaventure Head to West Random Island)
+D17-Head of Bay (West Random Head to Hopeall Head)
+D18-Western Inner Bay (Hopeall Head to Salvage Point)
+D19-Southern Outer Bay (Salvage Point to Grates Point)
+E20-Outer Bay (Grates Point to Western Bay Head)
+E21-Western Side (Western Bay Head to Feather Point)
+E22-Head of  Bay (Feather Point to Topsail)
+E23-Eastern Side (Topsail to Cape St. Francis)
+F24-St. John's Area (Cape St. Francis to Cape Spear)
+F25-Bay Bulls Area (Cape Spear to Cape Broyle)
+F26-Cape Ballard Region (Cape Broyle to Cape Race)
+G27-Trepassey Bay
+G28-St. Mary's Bay
+H29-Cape St. Mary's to Point May
+H30-Placentia Bay, Bald Head ot Grandy Point
+H31-Placentia Bay, Grandy Pt. to John de Bay Hd.
+H32-Placentia Bay, John de Bay Hd. To Point May
+I33-South Side, Point May to Point Rosie
+I34-Bottom of Bay, Point Rosie to Boxey Point
+I35-North Side, Boxey Pt. to Pass Island
+J36-Pass Island to Francois
+J37-Francois Light to Burgeo Islands
+J38-West of Burgeo Is. To Rose Blanche Pt.
+J39-West of Rose Blanche to Cape Ray
+K40-Southside, Cape Ray to Sandy Pt.
+K41-North Side, Sandy Pt. to Cape St. George
+L42-Bay of Islands Region
+L43-Port au Port Bay, Long Pt. to Bluff Hd.
+L44-Bay of Islands 
+M45-Bonne Bay (Cape St. Gregory to Martin Pt.)
+M46-St. Pauls (Martin Pt. to Daniels Hr. )
+M47-Ignorachoix Bay (Danielsl Hr. to Pt. Riche)
+N48-Point Riche to Ferrolle Pt."
+NafoArea,NAFO area where the specimen was collected, -
+SampleType,Type of experimental deisgn the sample was collected in,"1-Random
+2-Stratified
+3-Bycatch
+4-L50 sample
+5-Bait"
+Preservation,Preservation state when the specimen was measured,"0-Unkown
+1-Fresh
+2-Frozen
+3-Salted
+4-Formalin"
+SpecimenNumber,ID number for each specimen within a sample, -
+GearCode,Gear used to catch specimen,"0-UNKNOWN
+1-CODTRAP
+2-DIPNET
+3-CAST NET
+4-JIGGER
+5-HOOK AND LINE
+6-BEACH/BAR SEINE
+7-RINGNET
+8-HERRING TRAP
+9-PAIR SEINE
+10-PURSE SEINE- SIZE UNSPEC.
+11-PURSE SEINE- < 200     FMS
+12-PURSE SEINE-   201-250 FMS
+13-PURSE SEINE-   251-300 FMS
+14-PURSE SEINE-   301-350 FMS
+15-PURSE SEINE- > 350     FMS
+16-SQUID TRAP
+17-TUCK SEINE
+20-FIXED GILLNET- SIZE UNSPEC.
+21-FIXED GILLNET- < 2     IN. MESH
+22-FIXED GILLNET-   2     IN. MESH
+23-FIXED GILLNET-   2 1/4 IN. MESH
+24-FIXED GILLNET-   2 1/2 IN. MESH
+25-FIXED GILLNET-   2 3/4 IN. MESH
+26-FIXED GILLNET-   3     IN. MESH
+27-FIXED GILLNET- > 3     IN. MESH
+28-FIXED GILLNET-   MIXED
+29-FIXED GILLNET-   2 5/8 IN. MESH
+30-DRIFT GILLNET-- SIZE UNSPECIFIED
+31-DRIFT GILLNET-- < 2     INCH MESH
+32-DRIFT GILLNET--   2     INCH MESH
+33-DRIFT GILLNET--   2 1/4 INCH MESH
+34-DRIFT GILLNET--   2 1/2 INCH MESH
+35-DRIFT GILLNET--   2 3/4 INCH MESH
+36-DRIFT GILLNET--   3     INCH MESH
+37-DRIFT GILLNET-- > 3     INCH MESH
+38-DRIFT GILLNET--   MIXED
+40-TRAWL-- TYPE UNSPECIFIED
+41-BOTTOM (OTTER) TRAWL
+42-MIDWATER TRAWL
+43-SPUTNIK 1600-- SHRIMP TRAWL
+44-SHRIMP TRAWL
+45-CAMPELLEN 1800 TRAWL
+50-PICKED UP BY HAND"
+LengthMillemetres,Total length of specimen (mm), -
+WholeWeightGrams,Whole weight of specimen (g), -
+GuttedWeightGrams,Gutted weight of specimen (g), -
+SexCode,Sex of specimen,"1-Male
+2-Female
+3-Unknown"
+Maturity,Maturity stage of specimen,"0-Unknown
+1-Immature
+2-Developing
+3-Maturing
+4-Mature
+5-Ripe
+6-Running
+7-Spent
+8-Recovering"
+GonadWeightGrams,Weight of specimen's gonad (g), -
+SpawnType,Season the specimen was born (spring or fall) based on otolith,"0-Unknown
+1-Fall
+2-Spring"
+Age,"Age of specimen in years, based on otoliths. Unreliable after 11", -

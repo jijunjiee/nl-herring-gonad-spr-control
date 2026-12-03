@@ -1,0 +1,7 @@
+stratum,n_individuals,n_samples_SampleId,years_covered,length_min_cm,length_median_cm,length_max_cm,n_age_1_10,n_age_11_plus,n_unaged_0,n_female_maturity
+S0_Pooled_All,9407,193,7,14.5,31.1,39.0,5459,982,2966,4896
+S0_Pooled_Random,8663,178,7,16.6,31.0,39.0,4879,868,2916,4526
+S1_PurseSeine_Random,3275,67,7,17.6,31.1,39.0,1661,265,1349,1651
+S2_Gillnet_Random,2297,48,7,20.7,31.1,38.9,1201,262,834,1194
+S3_Fall_Random,2758,106,7,18.5,32.2,38.4,2299,459,0,1476
+S4_Spring_Random,2988,115,7,16.6,30.4,38.9,2579,409,0,1558

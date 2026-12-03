@@ -1,0 +1,3 @@
+subset,n_female,M_batches,beta_gonad,beta_gonad_lo,beta_gonad_hi,b_gutted,b_gutted_lo,b_gutted_hi
+Stage4_Intact_OLS,789,101,3.681,3.079,4.44,2.693,2.512,2.932
+Stage4_6_Controlled_ANCOVA,1202,110,3.89,3.319,4.432,2.731,2.598,2.906

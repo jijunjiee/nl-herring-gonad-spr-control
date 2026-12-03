@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, posterior samples, or figure source data, please cite this repository and the accompanying manuscript."
+title: "Empirical Maternal Gonad Hyperallometry and Multi-Gear Selectivity Control for Newfoundland & Labrador Atlantic Herring (2015-2022)"
+type: software
+authors:
+  - family-names: "Ji"
+    given-names: "Junjie"
+    # Add co-authors and ORCIDs before minting Zenodo release
+repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/nl-herring-gonad-spr-control"
+# doi: "10.5281/zenodo.<TO_BE_ASSIGNED>"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: MIT
+keywords:
+  - Atlantic herring
+  - Clupea harengus
+  - maternal gonad hyperallometry
+  - LBB
+  - GTG-LBSPR
+  - YPR-SPR control space
+  - harvest control rules
+  - multi-gear selectivity
+  - Newfoundland and Labrador

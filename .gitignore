@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# R session & IDE artifacts
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# Optional full 15.4 MB historical DFO extract (download via data/raw/README_RAW_DATA.md)
+data/raw/data.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

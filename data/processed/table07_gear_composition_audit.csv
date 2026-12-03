@@ -1,0 +1,13 @@
+"stratum","GearCode","GearName","n_fish","pct_fish","n_clusters","pct_clusters","mean_L_cm","sd_L_cm"
+"S0_Pooled_All",6,"Beach/bar seine (6)",977,10.39,20,10.36,31.12,3.24
+"S0_Pooled_All",8,"Herring trap (8)",247,2.63,5,2.59,30.32,2.9
+"S0_Pooled_All",10,"Purse seine (10)",3275,34.81,67,34.72,30.94,3.02
+"S0_Pooled_All",17,"Tuck seine (17)",1928,20.5,39,20.21,30.66,3.35
+"S0_Pooled_All",19,"Other seine/net (19)",39,0.41,1,0.52,29.61,3
+"S0_Pooled_All",20,"Set/fixed gillnet (20)",2941,31.26,61,31.61,30.87,2.94
+"S0_Pooled_Random",6,"Beach/bar seine (6)",927,10.7,19,10.67,30.96,3.23
+"S0_Pooled_Random",8,"Herring trap (8)",247,2.85,5,2.81,30.32,2.9
+"S0_Pooled_Random",10,"Purse seine (10)",3275,37.8,67,37.64,30.94,3.02
+"S0_Pooled_Random",17,"Tuck seine (17)",1878,21.68,38,21.35,30.6,3.36
+"S0_Pooled_Random",19,"Other seine/net (19)",39,0.45,1,0.56,29.61,3
+"S0_Pooled_Random",20,"Set/fixed gillnet (20)",2297,26.52,48,26.97,30.91,2.85
