@@ -21,7 +21,7 @@ source(file.path(.fig_script_dir, "theme_nature_herring.R"))
 # ------------------------------------------------------------------------------
 TXT <- list(
   ZH = list(
-    stem = "Fig6_Gonad_Gear_Control_ZH",
+    stem = "Fig7_Gonad_Gear_Control_ZH",
     # Panel a
     xa = "雌鱼全长 *L* (cm)",
     ya = "相对初熟母鱼 (25.7 cm) 的倍数",
@@ -74,7 +74,7 @@ TXT <- list(
     )
   ),
   EN = list(
-    stem = "Fig6_Gonad_Gear_Control_EN",
+    stem = "Fig7_Gonad_Gear_Control_EN",
     xa = "Female total length *L* (cm)",
     ya = "Relative output vs. *L*<sub>m50</sub> (25.7 cm)",
     la_gon_fit = "Gonad hyperallometry (*&beta;*<sub>gonad</sub> = 3.89)",

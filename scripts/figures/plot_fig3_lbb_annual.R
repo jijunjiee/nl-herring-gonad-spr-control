@@ -15,7 +15,7 @@ source(file.path(.fig_script_dir, "theme_nature_herring.R"))
 
 TXT <- list(
   ZH = list(
-    stem = "Fig2_LBB_Annual_ZH",
+    stem = "Fig3_LBB_Annual_ZH",
     x = "年份",
     ya = "全长 (cm)", yb = "相对捕捞死亡率 (*F/M*)", yc = "相对生物量 (*B/B*<sub>0</sub>)",
     gap_lbl = "无采样",
@@ -26,7 +26,7 @@ TXT <- list(
     ann_c = "<b>0.45</b>"
   ),
   EN = list(
-    stem = "Fig2_LBB_Annual_EN",
+    stem = "Fig3_LBB_Annual_EN",
     x = "Year",
     ya = "Total length (cm)", yb = "Relative fishing mortality (*F/M*)", yc = "Relative biomass (*B/B*<sub>0</sub>)",
     gap_lbl = "No data",

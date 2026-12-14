@@ -20,7 +20,7 @@ source(file.path(.fig_script_dir, "theme_nature_herring.R"))
 
 TXT <- list(
   ZH = list(
-    stem = "Fig1_LifeHistory_Selectivity_ZH",
+    stem = "Fig2_LifeHistory_Selectivity_ZH",
     xa = "精确耳石龄组 (龄)", ya = "全长 *L* (cm)",
     la_fall = "秋产 VBGF (*L*<sub>&infin;</sub> = 34.9, *K* = 0.29)",
     la_spr  = "春产 VBGF (*L*<sub>&infin;</sub> = 33.7, *K* = 0.29)",
@@ -46,7 +46,7 @@ TXT <- list(
     )
   ),
   EN = list(
-    stem = "Fig1_LifeHistory_Selectivity_EN",
+    stem = "Fig2_LifeHistory_Selectivity_EN",
     xa = "Otolith age (yr)", ya = "Total length *L* (cm)",
     la_fall = "Autumn VBGF (*L*<sub>&infin;</sub> = 34.9, *K* = 0.29)",
     la_spr  = "Spring VBGF (*L*<sub>&infin;</sub> = 33.7, *K* = 0.29)",

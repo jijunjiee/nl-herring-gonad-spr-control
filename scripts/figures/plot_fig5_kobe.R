@@ -19,7 +19,7 @@ source(file.path(.fig_script_dir, "theme_nature_herring.R"))
 
 TXT <- list(
   ZH = list(
-    stem = "Fig4_Kobe_Risk_ZH",
+    stem = "Fig5_Kobe_Risk_ZH",
     xa = "相对状态 (*B/B*<sub>MSY</sub> 或 SPR/SPR<sub>40%</sub>)",
     xb = "相对性腺繁殖状态 (SPR<sub>gonad</sub>/SPR<sub>40%</sub>)",
     y  = "相对捕捞死亡率 (*F/M*)",
@@ -41,7 +41,7 @@ TXT <- list(
     ann_d27  = "<span style='color:#A86614'><b>稳妥双控</b><br>(&minus;20% *F*，27 cm)</span>"
   ),
   EN = list(
-    stem = "Fig4_Kobe_Risk_EN",
+    stem = "Fig5_Kobe_Risk_EN",
     xa = "Relative status (*B/B*<sub>MSY</sub> or SPR/SPR<sub>40%</sub>)",
     xb = "Relative gonad status (SPR<sub>gonad</sub>/SPR<sub>40%</sub>)",
     y  = "Relative fishing mortality (*F/M*)",

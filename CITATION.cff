@@ -1,15 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this code, posterior samples, or figure source data, please cite this repository and the accompanying manuscript."
-title: "Empirical Maternal Gonad Hyperallometry and Multi-Gear Selectivity Control for Newfoundland & Labrador Atlantic Herring (2015-2022)"
+title: "Data-Limited Stock Assessment and Harvest Control Under Maternal Gonad Hyperallometry and Multi-Gear Selectivity: A Case Study of Newfoundland Atlantic Herring"
 type: software
 authors:
   - family-names: "Ji"
     given-names: "Junjie"
-    # Add co-authors and ORCIDs before minting Zenodo release
-repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/nl-herring-gonad-spr-control"
-# doi: "10.5281/zenodo.<TO_BE_ASSIGNED>"
+    orcid: "https://orcid.org/0009-0002-1808-4081"
+    affiliation: "Shandong University, Weihai, China"
+  - family-names: "Liao"
+    given-names: "Baochao"
+    orcid: "https://orcid.org/0000-0003-2857-2249"
+    affiliation: "Shandong University, Weihai, China"
+repository-code: "https://github.com/jijunjiee/nl-herring-gonad-spr-control"
 version: "1.0.0"
-date-released: "2026-12-03"
+date-released: "2026-12-14"
 license: MIT
 keywords:
   - Atlantic herring

@@ -4,8 +4,12 @@ System,JAGS,4.3.2,Bayesian MCMC engine for LBB & LBB-Baranov
 R,rjags,4.17,R interface to JAGS
 R,coda,0.19.4.1,MCMC diagnostics (Gelman-Rubin Rhat & ESS)
 R,LBSPR,0.1.6,GTG-LBSPR stock assessment & cluster bootstrap
+R,sf,1.1-3,Vector GIS geometry & Natural Earth 1:10m coastline rendering (Fig 1)
+R,rnaturalearth,1.0.1,Natural Earth vector coastline & bathymetry loader
+R,rnaturalearthdata,1.0.0,Bundled Natural Earth 1:50m macro country polygons
+R,ggspatial,1.1.11,Cartographic north arrow annotation
 R,ggplot2,4.0.3,Publication figure grammar
-R,patchwork,1.3.2,Multi-panel figure alignment & tagging
+R,patchwork,1.3.2,Multi-panel figure alignment & inset composition
 R,ggtext,0.2.0,Rich-text italic/subscript labels
 R,ggrepel,0.9.8,Non-overlapping label placement
 R,ragg,1.5.2,600 DPI PNG rasterizer

@@ -20,7 +20,7 @@ source(file.path(.fig_script_dir, "theme_nature_herring.R"))
 
 TXT <- list(
   ZH = list(
-    stem = "Fig5_YPR_SPR_ControlSpace_ZH",
+    stem = "Fig6_YPR_SPR_ControlSpace_ZH",
     x_lc = "50% 选择全长 *L*<sub>c</sub> (cm)",
     ya = "相对历史基准 *c*<sub>0</sub> 的 YPR 变化 (%)",
     yb = "产卵潜力比 (SPR<sub>gonad</sub> / SPR<sub>mass</sub>)",
@@ -49,7 +49,7 @@ TXT <- list(
     ann_d   = "<span style='color:#B84A39'><b>LBB *L*<sub>c,opt</sub> 低于<br>SPR<sub>gonad</sub> = 0.40<br>(*F/M* &ge; 0.58)</b></span>"
   ),
   EN = list(
-    stem = "Fig5_YPR_SPR_ControlSpace_EN",
+    stem = "Fig6_YPR_SPR_ControlSpace_EN",
     x_lc = "50% selection length *L*<sub>c</sub> (cm)",
     ya = "Equilibrium YPR change vs. *c*<sub>0</sub> (%)",
     yb = "Spawning potential ratio (SPR<sub>gonad</sub> / SPR<sub>mass</sub>)",

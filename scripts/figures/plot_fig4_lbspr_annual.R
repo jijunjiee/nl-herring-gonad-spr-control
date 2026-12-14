@@ -15,7 +15,7 @@ source(file.path(.fig_script_dir, "theme_nature_herring.R"))
 
 TXT <- list(
   ZH = list(
-    stem = "Fig3_LBSPR_Annual_ZH",
+    stem = "Fig4_LBSPR_Annual_ZH",
     x = "年份", ya = "渔具选择全长 (cm)", yb = "产卵潜力比 (SPR)",
     gap_lbl = "无采样",
     la_s50c = "*SL*<sub>50</sub> (常规选择年份)",
@@ -30,7 +30,7 @@ TXT <- list(
     ann_b19 = "<b>2019 低谷<br>SPR = 0.625</b>"
   ),
   EN = list(
-    stem = "Fig3_LBSPR_Annual_EN",
+    stem = "Fig4_LBSPR_Annual_EN",
     x = "Year", ya = "Gear selectivity length (cm)", yb = "Spawning potential ratio (SPR)",
     gap_lbl = "No data",
     la_s50c = "*SL*<sub>50</sub> (regular years)",

@@ -7,7 +7,9 @@
 required_pkgs <- c(
   # Stock assessment (LBB + GTG-LBSPR)
   "rjags", "coda", "LBSPR",
-  # Publication figures (Nature minimal style)
+  # Spatial study-area mapping (Figure 1)
+  "sf", "rnaturalearth", "rnaturalearthdata", "ggspatial",
+  # Publication figures (Nature minimal style, Figures 1-7 & S1)
   "ggplot2", "patchwork", "ggtext", "ggrepel",
   "ragg", "svglite", "systemfonts", "scales"
 )
@@ -19,10 +21,10 @@ if (length(missing) > 0) {
 }
 
 cat("\n=== Installed R Package Versions ===\n")
-cat(sprintf("  %-14s %s\n", "R", paste(R.version$major, R.version$minor, sep = ".")))
+cat(sprintf("  %-18s %s\n", "R", paste(R.version$major, R.version$minor, sep = ".")))
 if (requireNamespace("rjags", quietly = TRUE)) {
-  cat(sprintf("  %-14s %s\n", "JAGS", as.character(rjags::jags.version())))
+  cat(sprintf("  %-18s %s\n", "JAGS", as.character(rjags::jags.version())))
 }
 for (p in required_pkgs) {
-  cat(sprintf("  %-14s %s\n", p, as.character(packageVersion(p))))
+  cat(sprintf("  %-18s %s\n", p, as.character(packageVersion(p))))
 }
